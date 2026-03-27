@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:resizeMode="horizontal|vertical"
+    android:minHeight="52dp"
+    android:minWidth="110dp"
+    android:configure="com.example.myweather.widget.WeatherAppWidgetConfigActivity"
+    android:widgetFeatures="configuration_optional|reconfigurable"
+    android:updatePeriodMillis="3600000"
+    android:minResizeHeight="52dp"
+    android:minResizeWidth="110dp"
+    android:maxResizeHeight="422dp"
+    android:maxResizeWidth="624dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="1"
+    android:initialLayout="@layout/glance_default_loading_layout">
+</appwidget-provider>
