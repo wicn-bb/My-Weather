@@ -18,11 +18,12 @@
 <h1>屏幕截图</h1>  
 
 <p>
-  <img src="https://github.com/user-attachments/assets/fb21817b-29fa-4372-8baa-bce98de51168" width="200"/>
-  <img src="https://github.com/user-attachments/assets/5deec987-7bdb-477f-a7d6-c0cee37331f4" width="200"/>
-  <img src="https://github.com/user-attachments/assets/b8a0b094-e66b-4724-bd17-5ebd505a935e" width="200"/>
-  <img src="https://github.com/user-attachments/assets/7d947e61-82fd-4914-9aba-31c7ad50d831" width="200"/>
+  <img src="https://github.com/user-attachments/assets/f83f7000-325f-4fe8-9600-f35deb795b43" width="200"/>
+  <img src="https://github.com/user-attachments/assets/b86810ec-4ed8-4832-9406-7ff7be15c72c" width="200"/>
+  <img src="https://github.com/user-attachments/assets/105e0acd-a4ea-4cac-8a50-c379c63a244c" width="200"/>
+  <img src="https://github.com/user-attachments/assets/33f819d5-86f2-4bc3-8ae7-c7b89cef9c99" width="200"/>
 </p>
+
 
 <h1>应用架构</h1>
 
@@ -31,7 +32,8 @@
 
 数据层采用离线优先的模式，以本地数据存储作为单一可信数据源 (SSOT)，通过 Kotlin Flows 实现单向数据流动。
 
-<img width="529" height="431" alt="未命名绘图 drawio (1)" src="https://github.com/user-attachments/assets/f2e167f8-67ce-492b-ac5a-cb9f75d5d03a" />
+<img width="529" height="431" src="https://github.com/user-attachments/assets/363d4fcd-758d-4ecc-9072-ab6ef663b417" />
+
 
 <h1>Testing</h1>
 数据层Repository都被定义为接口，以便后续编写测试代码。
