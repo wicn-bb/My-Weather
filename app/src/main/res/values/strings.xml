@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">MyWeather</string>
+    <string name="menu">选择城市</string>
+    <string name="back_button">返回</string>
+    <string name="search_hint">Enter city name</string>
+    <string name="search">搜索城市</string>
+    <string name="favorite">关注城市</string>
+    <string name="currentLocation">当前定位</string>
+    <string name="widget_select_city">Select a city</string>
+    <string name="widget_loading">Loading weather...</string>
+    <string name="widget_add_city">Tap to choose a city</string>
+    <string name="widget_open_to_configure">Open to configure this widget.</string>
+    <string name="widget_high_low">H %1$s  L %2$s</string>
+</resources>

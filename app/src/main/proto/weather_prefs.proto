@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "com.example.myweather.datastore";
+option java_multiple_files = true;
+
+// 数字表示唯一标识id
+// repeated表示“重复的” -- 即 列表/数组
+message WeatherPreferences {
+  bool has_completed_onboarding = 1;
+}
